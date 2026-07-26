@@ -84,6 +84,11 @@ mvn exec:java -Dexec.mainClass="com.functional.testgen.examples.OpenApiExample"
 
 See [SCHEME.md](docs/SCHEME.md) for the full technical specification.
 
+## Platform Ops Docs
+
+- [平台职责说明书](docs/PLATFORM_RESPONSIBILITIES.md) — 各测试平台职责、边界、门禁与协作
+- [RACI 矩阵](docs/RACI.md) — 建设 / 日常 / 门禁的职责分工
+
 ## License
 
 See repository license file.
